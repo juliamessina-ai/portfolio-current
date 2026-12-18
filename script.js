@@ -43,11 +43,13 @@ function normalizePage(page) {
 
 let pageTransitionRun = 0;
 let pageContentAnimation;
+let pageRevealAnimation;
 
 async function showPage(page) {
   const nextPage = normalizePage(page);
   const run = ++pageTransitionRun;
   pageContentAnimation?.cancel();
+  pageRevealAnimation?.cancel();
   const previousPanel = panels.find(panel => panel.classList.contains("active"));
   const nextPanel = panels.find(panel => panel.dataset.pagePanel === nextPage);
   const animateContent = previousPanel && previousPanel !== nextPanel &&
@@ -72,6 +74,11 @@ async function showPage(page) {
     pageContentAnimation.cancel();
   }
 
+  const revealTransition = new CustomEvent('page-reveal-prepare', {
+    cancelable: true, detail: { previousPanel, nextPanel },
+  });
+  if (previousPanel !== nextPanel) document.dispatchEvent(revealTransition);
+
   panels.forEach((panel) => {
     panel.classList.toggle("active", panel.dataset.pagePanel === nextPage);
   });
@@ -86,12 +93,20 @@ async function showPage(page) {
   }
 
   window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  if (animateContent) document.dispatchEvent(new CustomEvent('page-reveal-collective', { detail: { nextPanel } }));
 
   if (animateContent) {
     pageContentAnimation = nextPanel.animate([
-      { opacity: 0, transform: `translateX(${24 * slideDirection}px)` },
-      { opacity: 1, transform: "translateX(0)" },
+      { transform: `translateX(${24 * slideDirection}px)` },
+      { transform: "translateX(0)" },
     ], { duration: 300, easing: "cubic-bezier(0.16, 1, 0.3, 1)" });
+    // Preserve the original slide; focus and colour density settle independently,
+    // with the same opacity/blur timing as the initial content entrance.
+    const revealTarget = nextPage === 'photos' ? nextPanel.querySelector('.photos-hero') : nextPanel;
+    pageRevealAnimation = revealTarget?.animate([
+      { opacity: 0, filter: window.matchMedia('(min-width: 1024px)').matches ? 'blur(5px)' : 'blur(0px)' },
+      { opacity: 1, filter: 'blur(0px)' },
+    ], { duration: 630, easing: 'ease-out' });
   }
 }
 
@@ -121,7 +136,7 @@ function initNavigation() {
 
 function initProjectCursor() {
   const projectCursor = document.querySelector(".project-cursor");
-  const projectTargets = document.querySelectorAll(".case-card[data-project], .challenge-card, .case-card:has(.case-sustainability-cover)");
+  const projectTargets = document.querySelectorAll(".four-case, .case-card[data-project], .challenge-card, .case-card:has(.case-sustainability-cover)");
 
   if (!projectCursor) return;
 

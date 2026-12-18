@@ -1,0 +1,75 @@
+.page-portfolio .challenge-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  height: auto;
+  gap: 16px 10px;
+}
+.page-portfolio .challenge-card.weather-card {
+  grid-column: 1;
+  grid-row: 1;
+  height: 100%;
+}
+.page-portfolio .radio-card {
+  grid-column: 2;
+  grid-row: 1;
+  background: transparent;
+  border-radius: 0;
+}
+.page-portfolio .time-card { grid-column: 3; }
+.page-portfolio .radio-card {
+  --phone-width: calc((100% - 18px) * .95);
+  width: 100%;
+  min-width: 0;
+}
+.radio-card::before {
+  content: "";
+  display: block;
+  width: var(--phone-width);
+  aspect-ratio: 419 / 855;
+}
+.radio-card iframe {
+  display: block;
+  position: absolute;
+  /* Both previews fit a 411px body inside 32px of viewport padding. */
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(var(--phone-width) * 411 / 419 + 32px);
+  height: calc(100% + 32px);
+  border: 0;
+  pointer-events: none;
+}
+.page-portfolio .challenge-card.pomodoro-card {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  height: auto;
+  padding: 56px 6% 32px;
+}
+.page-portfolio .pomodoro-card .pomodoro-video-frame {
+  position: static;
+  transform: none;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.74;
+}
+.page-portfolio .pomodoro-video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  clip-path: inset(5px 0 0 0 round clamp(14px, 3vw - 2px, 38px));
+}
+@media (min-width: 721px) {
+  .page-portfolio .weather-card::before,
+  .page-portfolio .weather-card .weather-rain-backdrop {
+    top: 52%;
+    height: 48%;
+    object-fit: cover;
+  }
+  .page-portfolio .weather-card .weather-phone-rain { top: calc(52% + 38px); }
+}
+@media (max-width: 720px) {
+  .page-portfolio .challenge-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+  .page-portfolio .challenge-card.weather-card { grid-column: 1; grid-row: auto; height: min(128vw, 520px); }
+  .page-portfolio .challenge-card.radio-card { grid-column: 1; grid-row: auto; height: auto; }
+  .page-portfolio .challenge-card.pomodoro-card { grid-column: 1; grid-row: auto; padding: 48px 4% 16px; }
+}

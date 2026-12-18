@@ -4692,7 +4692,7 @@ body.portfolio-alt-hover .hello-photo .hello-photo-wave {
 .case-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 56px 24px;
+  gap: 56px 16px;
 }
 
 .case-card {
@@ -4715,7 +4715,7 @@ body.portfolio-alt-hover .hello-photo .hello-photo-wave {
   position: relative;
   overflow: hidden;
   height: 414px;
-  border-radius: var(--radius-lg);
+  border-radius: clamp(10px, 1vw + 2px, 14px);
   margin-top: 11px;
   margin-bottom: 0;
 }

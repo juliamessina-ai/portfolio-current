@@ -1,0 +1,15 @@
+/* Progressive enhancement: without JS everything remains visible. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-boot .site-header,
+  .reveal-boot .page-photos .hello-title,
+  .reveal-boot .page-photos .intro-copy > p,
+  .reveal-boot .page-portfolio .hello-title,
+  .reveal-boot .page-portfolio .intro-copy > p,
+  .reveal-boot .page-portfolio .section-heading,
+  .reveal-boot .page-portfolio .challenge-card,
+  .reveal-boot .page-portfolio .case-card,
+  .reveal-boot .page-project > section,
+  .reveal-boot .page-project > .design-system-stages,
+  .reveal-boot .page-project > .project-back,
+  .reveal-pending { opacity: 0; }
+}

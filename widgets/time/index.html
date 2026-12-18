@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#221f1f"><meta name="apple-mobile-web-app-capable" content="yes"><title>Time — a little perspective</title>
+<link rel="stylesheet" href="styles.css?v=counter-blocks-225">
+</head>
+<body>
+<main class="phone" aria-label="Time concept">
+<div class="screen" id="screen" tabindex="0" aria-label="Swipe up or down to change the period">
+<div class="status" aria-hidden="true">
+  <span>9:41</span>
+  <div class="island"><i class="island-camera"></i></div>
+  <svg class="status-icons" viewBox="0 0 80 18" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#fff"><rect x="0" y="11" width="3.2" height="6" rx="1.4"/><rect x="5" y="8" width="3.2" height="9" rx="1.4"/><rect x="10" y="5" width="3.2" height="12" rx="1.4"/><rect x="15" y="2" width="3.2" height="15" rx="1.4"/></g>
+    <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M24.3 5.6C29.4 1.2 37.1 1.2 42.2 5.6" stroke-width="3.1"/><path d="M27.6 9.4C31 6.5 35.5 6.5 38.9 9.4" stroke-width="3.2"/><path d="M31.4 13C32.5 12 34 12 35.1 13" stroke-width="3.3"/></g>
+    <rect x="50.5" y="2" width="26" height="14" rx="3.5" fill="#221f1f" stroke="#696969" stroke-width="1.6"/>
+    <rect x="52.5" y="4" width="22" height="10" rx="1.8" fill="#fff"/>
+    <path d="M78 6.1C79.1 6.5 79.7 7.5 79.7 9S79.1 11.5 78 11.9V6.1Z" fill="#696969"/>
+  </svg>
+</div>
+<nav aria-label="Period"><button class="day" data-period="0" aria-pressed="true">1 day</button><button class="month" data-period="1" aria-pressed="false">1 month</button><button class="year" data-period="2" aria-pressed="false">1 year</button><button class="life" data-period="3" aria-pressed="false">all life</button><i class="indicator" aria-hidden="true"></i></nav>
+<section class="counter" aria-live="polite" aria-atomic="true"><div class="values"><div class="passed" id="passed">16/</div><div class="total" id="total">24</div><div class="unit" id="unit">hours</div></div></section>
+<svg id="balls" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="24 balls, one for each hour"></svg>
+<section class="life-message" aria-label="How about just starting to live?">
+  <div class="life-line" aria-hidden="true"><span>How about</span></div>
+  <div class="life-line" aria-hidden="true"><span>just</span></div>
+  <div class="life-line" aria-hidden="true"><span>starting</span></div>
+  <div class="life-line" aria-hidden="true"><span>to live?</span></div>
+</section>
+</div>
+</main>
+<p class="hint">swipe up / down <span>·</span> or use ↑ ↓</p>
+<script>
+(() => {
+  const slow=Number(new URLSearchParams(location.search).get('slow'))||1;
+  if(slow<=1)return;
+  const now=performance.now.bind(performance);
+  Object.defineProperty(performance,'now',{configurable:true,value:()=>now()/slow});
+  const raf=requestAnimationFrame.bind(window);
+  window.requestAnimationFrame=callback=>raf(timestamp=>callback(timestamp/slow));
+  const animate=Element.prototype.animate;
+  Element.prototype.animate=function(keyframes,options){
+    const timing=typeof options==='number'?options*slow:{...options};
+    if(typeof timing==='object'){
+      if(typeof timing.duration==='number')timing.duration*=slow;
+      if(typeof timing.delay==='number')timing.delay*=slow;
+    }
+    return animate.call(this,keyframes,timing);
+  };
+  const style=document.createElement('style');
+  style.textContent=`.indicator{transition-duration:${.35*slow}s,${.35*slow}s,${.3*slow}s!important}#balls [data-ball-index]{transition-duration:${.22*slow}s!important}`;
+  document.head.appendChild(style);
+})();
+</script>
+<script src="assets/matter.min.js"></script>
+<script src="app.js?v=slower-emission-228"></script>
+<script>
+  const periods = document.querySelectorAll('button[data-period]');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false;
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(document.body);
+  let step = 0;
+  setInterval(() => {
+    if (!visible || document.hidden || reducedMotion.matches) return;
+    const last = periods.length - 1;
+    step = (step + 1) % (2 * last);
+    periods[last - Math.abs(step - last)].click();
+  }, 4200);
+</script>
+</body>
+</html>

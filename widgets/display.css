@@ -1,0 +1,9 @@
+/* Keep the original scaling box, but show only the animated screen. */
+.presentation .device-wrap .phone {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none !important;
+}
+.presentation .phone .screen { box-shadow: none; }
+.presentation .phone .side,
+.presentation .phone .island { display: none; }

@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Julia Stepanova</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png?v=20260917-1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Istok+Web:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20261214-case-radius-2" />
+    <link rel="stylesheet" href="puzzle-glass.css?v=20260924-memes-11" />
+    <link rel="stylesheet" href="content-reveal.css?v=20261110" />
+    <link rel="stylesheet" href="concept-layout.css?v=pomodoro-8" />
+    <!-- Experimental full-width cases: remove this one link to restore the original grid. -->
+    <link rel="stylesheet" href="rounded-controls.css?v=9" />
+    <link rel="stylesheet" href="cases-700.css?v=151" />
+    <script src="content-reveal.js?v=showcase-1"></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Основная навигация">
+      <a class="brand" href="#portfolio" aria-label="Julia Stepanova">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 100 100" role="img" focusable="false">
+            <path class="smile-icon-path" d="m50.012 5.5547c-24.512 0-44.457 19.922-44.457 44.434s19.941 44.457 44.457 44.457c24.512 0 44.434-19.941 44.434-44.457 0-24.512-19.922-44.434-44.434-44.434zm0 5.5547c21.512 0 38.879 17.367 38.879 38.879s-17.367 38.898-38.879 38.898-38.898-17.391-38.898-38.898c0-21.512 17.391-38.879 38.898-38.879zm-10.828 24.035c-0.73828 0.003907-1.4453 0.30078-1.9609 0.82031-0.51953 0.52344-0.8125 1.2344-0.80859 1.9688v6.9727c0.007813 1.5234 1.2422 2.7617 2.7695 2.7656 0.73438 0.003906 1.4414-0.28516 1.9648-0.80469 0.52344-0.51953 0.82031-1.2266 0.82031-1.9609v-6.9727c0.003906-0.73828-0.28906-1.4492-0.8125-1.9766-0.52344-0.52344-1.2344-0.81641-1.9727-0.8125zm21.633 0h-0.003906c-0.73828 0.003907-1.4414 0.30078-1.9609 0.82031-0.51953 0.52344-0.80859 1.2344-0.80469 1.9688v6.9727c0.003906 1.5234 1.2383 2.7617 2.7656 2.7656 0.73828 0.003906 1.4453-0.28516 1.9688-0.80469 0.52344-0.51953 0.81641-1.2266 0.82031-1.9609v-6.9727c0.003907-0.73828-0.28906-1.4492-0.8125-1.9766-0.52344-0.52344-1.2344-0.81641-1.9766-0.8125zm-28.812 24.871h-0.003906c-0.65234 0.046875-1.2695 0.32422-1.7383 0.78125-1.0938 1.0664-1.125 2.8164-0.0625 3.918 5.1875 5.3672 12.344 8.4102 19.809 8.4102 7.4648 0 14.605-3.0391 19.793-8.4102h-0.003906c1.0586-1.1016 1.0312-2.8516-0.066406-3.918-0.53125-0.51172-1.2461-0.79297-1.9844-0.77734-0.73438 0.011719-1.4336 0.31641-1.9492 0.84375-4.1406 4.2852-9.8281 6.6992-15.789 6.6992-5.9609 0-11.668-2.4141-15.809-6.6992h0.003906c-0.57422-0.59766-1.3828-0.90625-2.2031-0.84766z" />
+          </svg>
+        </span>
+        <span class="pill">Julia Stepanova</span>
+      </a>
+
+      <nav class="segment" aria-label="Разделы сайта">
+        <button class="segment-button active" type="button" data-page="portfolio" data-label="Portfolio">Portfolio</button>
+        <button class="segment-button" type="button" data-page="photos" data-label="Photos">Photos</button>
+      </nav>
+
+      <div class="contacts" aria-label="Контакты">
+        <a class="contact" href="https://t.me/julia_messina" aria-label="Telegram">
+          <span class="pill"><span class="contact-label-desktop">telegram</span><span class="contact-label-mobile">tg</span></span>
+          <span class="contact-icon contact-icon-blue" aria-hidden="true">
+            <svg viewBox="0 0 14 14" focusable="false">
+              <path d="M11.3725 2.62325L3.37012 10.6256" />
+              <path d="M3.01352 2.99271V10.9885H11.0093" />
+            </svg>
+          </span>
+        </a>
+        <a class="contact" href="mailto:Sirahouel@gmail.com" aria-label="Gmail">
+          <span class="pill"><span class="contact-label-desktop">gmail</span><span class="contact-label-mobile">gm</span></span>
+          <span class="contact-icon contact-icon-green" aria-hidden="true">
+            <svg viewBox="0 0 14 14" focusable="false">
+              <path d="M11.3725 2.62325L3.37012 10.6256" />
+              <path d="M3.01352 2.99271V10.9885H11.0093" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <div class="project-cursor" aria-hidden="true">
+      <span class="project-cursor-label">Подробнее</span>
+      <span class="project-cursor-icon">
+        <svg viewBox="0 0 14 14" focusable="false">
+          <path d="M11.3725 2.62325L3.37012 10.6256" />
+          <path d="M3.01352 2.99271V10.9885H11.0093" />
+        </svg>
+      </span>
+    </div>
+
+    <main>
+      <section class="page page-portfolio active" data-page-panel="portfolio">
+        <div class="portfolio-alt-background" aria-hidden="true">
+          <video class="portfolio-alt-effect-video" muted loop playsinline preload="none">
+            <source data-src="assets/effects/portfolio-alt-hover-effect.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <section class="intro portfolio-intro" aria-labelledby="portfolio-title">
+          <div class="intro-flip-tiles" aria-hidden="true" hidden>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="M13 29 12 12 26 21Q33 18 40 22L53 13 51 33Q55 52 33 54 12 54 13 29Z" fill="white"/><path d="M23 33v4m19-4v4m-13 6 4 3 4-3M15 40 7 38m8 7-8 2m42-7 8-2m-8 7 8 2" stroke="black"/></svg></span></div></div>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="M27 24C13 9 35 1 37 20 49 7 62 25 43 30 61 35 47 53 37 40 34 58 15 52 23 37 5 40 5 19 27 24Z" fill="white"/><circle cx="32" cy="30" r="7" stroke="black"/><path d="M32 46v13m0-5 10-5" stroke="white"/></svg></span></div></div>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="M13 27h32v14Q44 53 29 53 14 53 13 41Z" fill="white"/><path d="M46 29q17-2 10 13-4 5-11 2M11 57h39M23 20q-7-5 0-12m12 12q-7-5 0-12" stroke="white"/><path d="M24 36v3m11-3v3m-11 6q5 4 10 0" stroke="black"/></svg></span></div></div>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="m32 7 7 17 19 3-14 13 3 19-16-10-17 8 4-18L5 25l19-1Z" fill="white"/><path d="M25 30v4m13-4v4m-13 7q6 5 12 0" stroke="black"/></svg></span></div></div>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="M32 53C23 47 8 36 9 23 10 10 25 9 32 21 39 8 55 11 55 24 55 36 41 47 32 53Z" fill="white"/><path d="M25 28v4m14-4v4m-14 7q7 6 14 0" stroke="black"/></svg></span></div></div>
+            <div class="intro-flip-tile"><div class="intro-flip-inner"><span class="intro-tile-front"></span><span class="intro-tile-back"><svg viewBox="0 0 64 64"><path d="M14 23h10l4-7h12l4 7h7q5 0 5 6v19q0 5-5 5H14q-6 0-6-5V29q0-6 6-6Z" fill="white"/><circle cx="33" cy="37" r="10" stroke="black"/><path d="M29 34q4-4 8 0" stroke="black"/><circle cx="48" cy="29" r="2" fill="black"/></svg></span></div></div>
+          </div>
+          <div class="intro-copy">
+            <h1 id="portfolio-title" class="hello-title" tabindex="0">
+              <span class="hello-text">
+                <span class="hello-text-face hello-text-front">Привет, Я Юля</span>
+                <span class="hello-text-face hello-text-back">Эй-эй, привет!</span>
+              </span>
+              <span class="hello-photo" aria-hidden="true">
+                <img loading="eager" decoding="async" fetchpriority="high" class="hello-photo-pixel" src="assets/portrait-default-20260819.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-blink" src="assets/portrait-blink-20260819.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-look-right" src="assets/portrait-look-right-20260825.svg?v=black-bg-4" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-look-right-wink" src="assets/portrait-look-right-wink-20260825.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-1" src="assets/portrait-wave-20260819c-1.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-2" src="assets/portrait-wave-20260819c-2.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-3" src="assets/portrait-wave-20260819c-3.svg?v=black-bg-2" alt="" />
+                <img loading="lazy" decoding="async" class="hello-photo-alt" src="assets/portfolio-alt-portrait.png" alt="" />
+              </span>
+            </h1>
+            <p>
+              Я UX/UI‑дизайнер с 3+&nbsp;лет опыта в B2C. Работала с e‑commerce
+              проектами, личными кабинетами, программами лояльности и лендингами
+            </p>
+            <img loading="lazy" decoding="async" class="portfolio-alt-signal" src="assets/portfolio-alt-signal.svg" alt="" aria-hidden="true" />
+          </div>
+          <div class="puzzle-layer" aria-hidden="true">
+            <div class="puzzle-piece meme-piece meme-piece-left">
+              <img class="meme-picture" src="assets/hover-meme-days-hq.png" alt="" />
+              <span class="meme-caption">любимый<br />мем раз</span>
+              <img class="meme-arrow" src="assets/hover-meme-arrow-left-final.svg" alt="" />
+            </div>
+            <div class="puzzle-piece meme-piece meme-piece-right">
+              <img class="meme-picture" src="assets/hover-meme-life-hq.png" alt="" />
+              <span class="meme-caption">любимый<br />мем два</span>
+              <img class="meme-arrow" src="assets/hover-meme-arrow-right-final.svg" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <section class="cases" aria-label="Портфолио">
+          <div class="case-grid showcases">
+            <article class="case-card showcase" data-project="loyalty-program" role="link" tabindex="0">
+              <div class="show-copy">
+                <div class="show-tags"><span class="pill">Ramayana Water Park</span><span class="pill">2024–2025</span></div>
+                <h3>Программа<br>лояльности &amp;<br>Личный кабинет</h3>
+                <div class="show-summary"><span class="mf-summary-label" aria-hidden="true">→</span> Обновление ключевых флоу сайта, разгрузка саппорта, <span>+14%</span> конверсия продаж доп. услуг парка (фудкорт, локеры, кабаны), <span>+15%</span> AOV Увеличение среднего чека внутри парка, оптимизация внутренней логистики.</div>
+              </div>
+              <div class="show-art long-cover">
+                <div class="cover-window"><img src="assets/wide-loyalty-figma.png" loading="lazy" alt=""></div>
+              </div>
+            </article>
+            <article class="case-card showcase showcase-park">
+              <div class="show-copy">
+                <div class="show-tags"><span class="pill">Ramayana Water Park</span><span class="pill">2024–2026</span></div>
+                <h3>Ramayana Water<br>Park website</h3>
+                <div class="show-summary"><span class="mf-summary-label" aria-hidden="true">→</span> Страница об <span>экологических инициативах</span> Ramayana Water Park: как парк снижает энергопотребление, повторно использует воду и перерабатывает отходы.</div>
+              </div>
+              <div class="show-art case-sustainability-cover long-cover">
+                <div class="cover-window"><img src="assets/loyalty-main-desktop.jpg" loading="eager" decoding="async" alt=""></div>
+              </div>
+            </article>
+            <article class="case-card showcase" data-project="mark-formelle" role="link" tabindex="0">
+              <div class="show-copy">
+                <div class="show-tags"><span class="pill">Mark Formelle</span><span class="pill">2023–2024</span></div>
+                <h3>Mark Formelle</h3>
+                <div class="show-summary"><span class="mf-summary-label" aria-hidden="true">→</span> <span>+18% в оплату</span> снижение процента брошенных корзин, рост конверсии этапа оформления заказа, <span>-45 секунд</span> ускорение оформления заказа, рост бронирований через сайт.</div>
+              </div>
+              <div class="show-art">
+                <video data-src="assets/mark-formelle-cover-video.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+            <article class="case-card showcase" data-project="design-system" role="link" tabindex="0">
+              <div class="show-copy">
+                <div class="show-tags"><span class="pill">Ramayana Water Park</span><span class="pill">2024–2026</span></div>
+                <h3>Ramayana Park<br>Design system</h3>
+                <div class="show-summary"><span class="mf-summary-label" aria-hidden="true">→</span> <span>в 2 раза</span> быстрее передача экранов в разработку, разработчики начали внедрять компоненты</div>
+              </div>
+              <div class="show-art">
+                <img src="assets/design-system-preview-81.png" width="3486" height="2214" loading="lazy" alt="">
+              </div>
+            </article>
+          </div>
+
+          <div class="concepts">
+            <div class="section-heading">
+              <h2>UI Challenge &amp; Concepts</h2>
+            </div>
+
+            <div class="mobile-concepts">
+              <article class="challenge-card concept-screen">
+                <img src="assets/concept-north-forest.png" alt="North Forest — Muhrophone" loading="lazy" />
+              </article>
+              <article class="challenge-card concept-screen">
+                <img src="assets/concept-onboarding.png" alt="Выбор цели использования приложения" loading="lazy" />
+              </article>
+              <article class="challenge-card concept-screen">
+                <img src="assets/concept-craft-369745849.png" width="419" height="853" loading="lazy" alt="Design is a craft — рука в луче света" />
+              </article>
+              <article class="challenge-card radio-card" aria-label="Radio concept">
+                <iframe src="widgets/radio/index.html?portfolio&display" title="Radio — анимированный экран" loading="lazy" tabindex="-1"></iframe>
+              </article>
+            </div>
+            <div class="challenge-grid">
+              <article class="challenge-card weather-card">
+                <span class="show-tags concept-tags"><span class="pill">Weather widget</span></span>
+                <div class="weather-phone weather-phone-sun" aria-label="Анимированный солнечный виджет в мокапе телефона">
+                  <span class="weather-phone-button weather-phone-mute" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-volume-up" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-volume-down" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-side" aria-hidden="true"></span>
+                  <div class="weather-phone-screen">
+                    <iframe class="weather-sun-frame" data-src="widgets/sun/index.html?v=94" title="Weather widget: солнце" loading="lazy"></iframe>
+                  </div>
+                  <div class="weather-status-bar" aria-hidden="true">
+                    <span class="weather-status-time">09:47</span>
+                    <span class="weather-dynamic-island"><i class="weather-island-camera"></i></span>
+                    <svg class="weather-status-icons" viewBox="0 0 55 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g fill="currentColor">
+                        <rect x="0" y="5" width="2.5" height="4" rx="1.25" />
+                        <rect x="4" y="3.5" width="2.5" height="5.5" rx="1.25" />
+                        <rect x="8" y="1.75" width="2.5" height="7.25" rx="1.25" />
+                        <rect x="12" width="2.5" height="9" rx="1.25" />
+                      </g>
+                      <g stroke="currentColor" stroke-linecap="round" stroke-width="1.45">
+                        <path d="M19 2.2C22.1-.35 27.1-.35 30.2 2.2" />
+                        <path d="M21.6 4.65c1.75-1.45 4.25-1.45 6 0" />
+                      </g>
+                      <circle cx="24.6" cy="7.35" r="1.05" fill="currentColor" />
+                      <rect x="35.5" y=".65" width="16.5" height="7.7" rx="2.1" stroke="currentColor" stroke-opacity=".75" stroke-width="1.1" />
+                      <rect x="37" y="2" width="13.5" height="5" rx="1.15" fill="currentColor" />
+                      <path d="M53 3v3c1 0 1.5-.55 1.5-1.5S54 3 53 3Z" fill="currentColor" fill-opacity=".75" />
+                    </svg>
+                  </div>
+                </div>
+                <img loading="lazy" decoding="async" class="weather-rain-backdrop" src="assets/weather-rain-backdrop-20260928.jpg" alt="" aria-hidden="true" />
+                <div class="weather-phone weather-phone-rain" aria-label="Анимированный дождевой виджет в мокапе телефона">
+                  <span class="weather-phone-button weather-phone-mute" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-volume-up" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-volume-down" aria-hidden="true"></span>
+                  <span class="weather-phone-button weather-phone-side" aria-hidden="true"></span>
+                  <div class="weather-phone-screen">
+                    <div class="weather-widget-embed">
+                      <iframe data-src="widgets/rain/index.html?v=94" title="Weather widget: дождь" loading="lazy"></iframe>
+                    </div>
+                  </div>
+                  <div class="weather-status-bar" aria-hidden="true">
+                    <span class="weather-status-time">09:47</span>
+                    <span class="weather-dynamic-island"><i class="weather-island-camera"></i></span>
+                    <svg class="weather-status-icons" viewBox="0 0 55 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g fill="currentColor">
+                        <rect x="0" y="5" width="2.5" height="4" rx="1.25" />
+                        <rect x="4" y="3.5" width="2.5" height="5.5" rx="1.25" />
+                        <rect x="8" y="1.75" width="2.5" height="7.25" rx="1.25" />
+                        <rect x="12" width="2.5" height="9" rx="1.25" />
+                      </g>
+                      <g stroke="currentColor" stroke-linecap="round" stroke-width="1.45">
+                        <path d="M19 2.2C22.1-.35 27.1-.35 30.2 2.2" />
+                        <path d="M21.6 4.65c1.75-1.45 4.25-1.45 6 0" />
+                      </g>
+                      <circle cx="24.6" cy="7.35" r="1.05" fill="currentColor" />
+                      <rect x="35.5" y=".65" width="16.5" height="7.7" rx="2.1" stroke="currentColor" stroke-opacity=".75" stroke-width="1.1" />
+                      <rect x="37" y="2" width="13.5" height="5" rx="1.15" fill="currentColor" />
+                      <path d="M53 3v3c1 0 1.5-.55 1.5-1.5S54 3 53 3Z" fill="currentColor" fill-opacity=".75" />
+                    </svg>
+                  </div>
+                </div>
+              </article>
+              <article class="challenge-card pomodoro-card" aria-label="Pomodoro timer">
+                <span class="show-tags concept-tags"><span class="pill">Pomodoro + to do</span></span>
+                <div class="pomodoro-video-frame">
+                  <video data-src="assets/pomodoro-timer.mp4" muted loop playsinline preload="none"></video>
+                </div>
+              </article>
+            </div>
+            <img class="challenge-card concept-widgets" src="assets/concept-widgets-2147232212.jpg" width="1618" height="1040" loading="lazy" alt="Виджеты New Plan, Image notes и Your files" />
+            <div class="mobile-concepts single-concept">
+              <article class="challenge-card radio-card time-card" aria-label="Time Concept">
+                <iframe src="widgets/time/preview.html?display" title="Time Concept — анимированный экран" loading="lazy" tabindex="-1"></iframe>
+              </article>
+            </div>
+          </div>
+        </section>
+        <footer class="portfolio-signoff" hidden>
+          <span class="hello-photo" aria-hidden="true">
+            <img loading="lazy" decoding="async" class="hello-photo-pixel" src="assets/portrait-default-20260819.svg?v=black-bg-2" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-blink" src="assets/portrait-blink-20260819.svg?v=black-bg-2" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-look-right" src="assets/portrait-look-right-20260825.svg?v=black-bg-4" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-look-right-wink" src="assets/portrait-look-right-wink-20260825.svg?v=black-bg-2" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-1" src="assets/portrait-wave-20260819c-1.svg?v=black-bg-2" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-2" src="assets/portrait-wave-20260819c-2.svg?v=black-bg-2" alt="" />
+            <img loading="lazy" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-3" src="assets/portrait-wave-20260819c-3.svg?v=black-bg-2" alt="" />
+          </span>
+          <p>С вниманием<br>к каждой детали.</p>
+        </footer>
+      </section>
+
+      <section class="page page-photos" data-page-panel="photos">
+        <section class="intro portfolio-intro photos-hero" aria-labelledby="photos-title">
+          <div class="intro-copy">
+            <h1 id="photos-title" class="hello-title" tabindex="0">
+              <span class="hello-text">
+                <span class="hello-text-face hello-text-front">Щёлк?</span>
+                <span class="hello-text-face hello-text-back">Щёлк!</span>
+              </span>
+              <span class="hello-photo" aria-hidden="true">
+                <img loading="eager" decoding="async" class="hello-photo-pixel" src="assets/portrait-default-20260819.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-blink" src="assets/portrait-blink-20260819.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-look-right" src="assets/portrait-look-right-20260825.svg?v=black-bg-4" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-look-right-wink" src="assets/portrait-look-right-wink-20260825.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-1" src="assets/portrait-wave-20260819c-1.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-2" src="assets/portrait-wave-20260819c-2.svg?v=black-bg-2" alt="" />
+                <img loading="eager" decoding="async" class="hello-photo-pixel hello-photo-wave hello-photo-wave-3" src="assets/portrait-wave-20260819c-3.svg?v=black-bg-2" alt="" />
+              </span>
+            </h1>
+            <p>
+              Я&nbsp;много фотографирую на&nbsp;плёнку и&nbsp;исследую мир через камеру.
+              Здесь&nbsp;— часть того, как я&nbsp;вижу мир и&nbsp;на&nbsp;что люблю смотреть
+            </p>
+          </div>
+        </section>
+
+        <section class="photo-grid photo-grid-figma" aria-label="Фотографии">
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:690/1041;--source-ratio:1041/690"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:108.77%;--image-h:109.77%;--image-left:-4.88%;--image-top:-5.73%" src="assets/photo-originals/figma-564-01.png" alt="Человек на берегу" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/forest-road-replacement-20260908.png" alt="Лесная дорога" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:460/686"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/cat-replacement-20260908.png" alt="Кот за деревянным забором" /></div></figure>
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:690/1029.665;--source-ratio:579/388"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:111.66%;--image-h:111.47%;--image-left:-5.87%;--image-top:-5.8%" src="assets/photo-originals/figma-564-04.png" alt="Дом у воды" /></div></figure>
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:690/1029.876;--source-ratio:603/404"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:120.12%;--image-h:119.94%;--image-left:-7.56%;--image-top:-13.78%" src="assets/photo-originals/figma-564-05.png" alt="Скворечник среди деревьев" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:460/686"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/blossoms-replacement-20260908.png" alt="Цветущие ветви" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:458.407/687.694"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:117.77%;--image-h:117.68%;--image-left:-1.9%;--image-top:-12.13%" src="assets/photo-originals/figma-564-07.png" alt="Окно деревянного дома" /></div></figure>
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:458.407/687.694;--source-ratio:687.694/458.407"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:108.17%;--image-h:108.16%;--image-left:-4.08%;--image-top:-5.74%" src="assets/photo-originals/figma-564-08.png" alt="Лесной ручей" /></div></figure>
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:2048/3089;--source-ratio:3089/2048"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:109.5%;--image-h:109.5%;--image-left:-5.18%;--image-top:-6.37%" src="assets/photo-originals/figma-564-09.png" alt="Солнечный фасад" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/260521000662650004.jpg" alt="Дом среди деревьев" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/shoes-replacement-20260908.png" alt="Отражение в окне" /></div></figure>
+          <figure class="photo-tile photo-tile-rotated" style="--tile-ratio:690/1041;--source-ratio:1041/690"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:109.88%;--image-h:110.9%;--image-left:-5.4%;--image-top:-5.51%" src="assets/photo-originals/figma-564-12.png" alt="Пейзаж у воды" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:124.17%;--image-h:124.17%;--image-left:-12.08%;--image-top:-19.16%" src="assets/photo-originals/figma-564-16.png" alt="Берёза у воды" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/arch-replacement-20260908.png" alt="Ручей у каменной арке" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:108.56%;--image-h:108.56%;--image-left:-4.12%;--image-top:-4.26%" src="assets/photo-originals/figma-564-17.png" alt="Портрет на природе" /></div></figure>
+          <figure class="photo-tile" style="--tile-ratio:2048/3089"><div class="photo-frame"><img loading="lazy" decoding="async" src="assets/photo-originals/bottles-replacement-20260908.jpg" alt="Бутылки на заборе и паутина" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:112.378%;--image-h:112.378%;--image-left:-7.166%;--image-top:-5.808%"><div class="photo-frame"><img width="690" height="1032" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-04370-0009%202.png" alt="Скетчбук и коробка пастели" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111.831%;--image-h:112.698%;--image-left:-5.511%;--image-top:-5.862%"><div class="photo-frame"><img width="690" height="1040" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-06106-0010%201.png" alt="Резной фронтон в тени деревьев" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111.831%;--image-h:111.831%;--image-left:-5.997%;--image-top:-6.024%"><div class="photo-frame"><img width="690" height="1032" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-08235-015A%201.png" alt="Качели и лодка у воды" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:112.561%;--image-h:112.561%;--image-left:-6.199%;--image-top:-6.826%"><div class="photo-frame"><img width="690" height="1032" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-08235-017A%201.png" alt="Яблоки на ветках" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111.650%;--image-h:111.650%;--image-left:-5.663%;--image-top:-5.825%"><div class="photo-frame"><img width="690" height="1032" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-08235-020A%201.png" alt="Белые птицы на тёмной воде" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:112.195%;--image-h:112.195%;--image-left:-6.341%;--image-top:-6.369%"><div class="photo-frame"><img width="690" height="1032" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-08235-029A%201.png" alt="Красный игрушечный самолёт на настиле" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0037.JPG" alt="Домик на берегу озера" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0004.JPG" alt="Розовые цветы" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0022.JPG" alt="Руки с рисунком пастелью" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-012A.JPG" alt="Лесной ручей" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0008.JPG" alt="Красные ягоды у забора" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D1%84%D0%BE%D1%82%D0%BE%20%D0%BE%D0%BA%D0%BE%D0%BA%D1%88%D0%BE%D0%BA.jpg" alt="Солнечное окно с цветными шторами" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-6%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0014.JPG" alt="Сухие травы" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:135%;--image-h:135%;--image-left:-6%;--image-top:-25%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0027.JPG" alt="Подвеска на окне" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0002.JPG" alt="Малина на ветке" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09961-0005.JPG" alt="Солнечный свет в деревянном храме" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0024.JPG" alt="Гербарий в блокноте" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0006.JPG" alt="Чашка малины на листе" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0025.JPG" alt="Осенний лес через окно" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0029.JPG" alt="Гирлянда в сумерках" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0020.JPG" alt="Осенние листья на ветках" /></div></figure>
+          <figure class="photo-tile photo-film" style="--tile-ratio:690/1032;--image-w:111%;--image-h:111%;--image-left:-4.5%;--image-top:-5.7%"><div class="photo-frame"><img width="2397" height="3578" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D1%84%D0%BE%D1%82%D0%BE%20%D0%BE%D0%BA%D0%BD%D0%BE2.jpg" alt="Река за окном" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape" style="--tile-ratio:690/462"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:112.42%;--image-h:112.35%;--image-left:-5.2%;--image-top:-6.03%" src="assets/photo-originals/figma-564-21.png" alt="Фиолетовые цветы" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape" style="--tile-ratio:690/462"><div class="photo-frame"><img loading="lazy" decoding="async" style="--image-w:108.27%;--image-h:108.25%;--image-left:-5.21%;--image-top:-5.55%" src="assets/photo-originals/figma-564-24.png" alt="Растения в вечернем свете" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:109.853%;--image-h:109.811%;--image-left:-5.204%;--image-top:-5.319%"><div class="photo-frame"><img width="1388" height="929" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-04370-0007%204.png" alt="Цветная пастель и клевер" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:109.465%;--image-h:109.423%;--image-left:-5.048%;--image-top:-5.183%"><div class="photo-frame"><img width="1388" height="929" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-04370-0008%202.png" alt="Рисунок пастелью на траве" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:109.723%;--image-h:109.681%;--image-left:-5.138%;--image-top:-5.195%"><div class="photo-frame"><img width="1388" height="929" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-04370-0019%202.png" alt="Кувшинки и отражение облаков" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:109.853%;--image-h:109.929%;--image-left:-5.006%;--image-top:-5.792%"><div class="photo-frame"><img width="1388" height="930" loading="lazy" decoding="async" src="assets/photo-originals/film-collection-15/R1-06013-0003%201.png" alt="Связки сухих трав" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D0%BF%D0%B5%D0%B8%CC%86%D0%B7%D0%B0%D0%B6%202.jpg" alt="Дом у воды на фоне осеннего леса" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-008A.JPG" alt="Мох и лишайник на ветке" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D1%84%D0%BE%D1%82%D0%BE%20%D1%85%D1%80%D0%B0%D0%BC.jpg" alt="Белый храм у озера" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-003A.JPG" alt="Изгородь в поле" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0030.JPG" alt="Иней на шиповнике" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D0%BF%D0%B5%D0%B8%CC%86%D0%B7%D0%B0%D0%B61.jpg" alt="Деревня у подножия холма" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-007A.JPG" alt="Дерево в поле на закате" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-026A.JPG" alt="Ствол дерева во мху" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-032A.JPG" alt="Деревянный дом за оградой" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09961-0020.JPG" alt="Волны у камней" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/%D1%84%D0%BE%D1%82%D0%BE%20%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C.jpg" alt="Деревянная церковь среди елей" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-020A.JPG" alt="Цветы среди опавших листьев" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-004A.JPG" alt="Туман над рекой" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-008A.JPG" alt="Старая постройка у леса" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09964-0031.JPG" alt="Озеро за ветками берёзы" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-004A.JPG" alt="Семейные фотографии за стеклом" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-021A.JPG" alt="Ограды среди сосен" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09962-023A.JPG" alt="Сиреневый дом среди сосен" /></div></figure>
+          <figure class="photo-tile photo-tile-landscape photo-film" style="--tile-ratio:690/462;--image-w:110%;--image-h:110%;--image-left:-5%;--image-top:-6.6%"><div class="photo-frame"><img width="3578" height="2397" loading="lazy" decoding="async" src="assets/photo-originals/autumn-2026/R1-09963-009A.JPG" alt="Дом и берёзы на закате" /></div></figure>
+        </section>
+      </section>
+
+      <section class="page page-project page-loyalty" data-page-panel="loyalty-program" aria-label="Проект Программа лояльности">
+        <section class="loyalty-section loyalty-hero">
+          <div class="loyalty-hero-copy">
+            <div class="loyalty-hero-meta project-hero-meta">
+              <div class="show-tags">
+                <span class="pill">2024–2026</span>
+              </div>
+            </div>
+            <div class="loyalty-title-block">
+              <h1>Программа лояльности<br />и личный кабинет Ramayana</h1>
+            </div>
+            <div class="loyalty-results">
+              <p>
+                <span class="mf-summary-label" aria-hidden="true">→</span>
+                Обновление ключевых флоу сайта, разгрузка саппорта,
+                <span>+14%</span> конверсия продаж доп. услуг парка
+                (фудкорт, локеры, кабаны), <span>+15%</span> AOV
+                Увеличение среднего чека внутри парка, оптимизация
+                внутренней логистики.
+              </p>
+            </div>
+          </div>
+
+          <div class="loyalty-shot loyalty-shot-hero">
+            <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-hero-hq.png" alt="Личный кабинет программы лояльности Ramayana" />
+          </div>
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>О продукте</h2>
+            <p>
+              Ramayana Water Park — крупнейший аквапарк мира, №&nbsp;1 по
+              величине и популярности в Таиланде, №&nbsp;9 — в мире. Основной поток клиентов —
+              местные жители, туристы и локальные посетители, которые совершают
+              разовый визит. Привлечение каждого нового пользователя обходится
+              маркетингу дорого.
+            </p>
+          </div>
+          <div class="loyalty-copy-row">
+            <h2>Задача</h2>
+            <div>
+              <p>Перед дизайном стояла задача — разработать единую экосистему, которая решит три ключевые бизнес-цели:</p>
+              <p>LTV & Retention: мотивировать пользователей возвращаться в парк повторно за счёт ценности накопленных бонусов.</p>
+              <p>Увеличение среднего чека (AOV): стимулировать внутренние продажи (еда, сувениры, аренда локеров, фото) через геймификацию.</p>
+              <p>Оптимизация офлайн-логистики: разгрузить кассы на входе и внутри парка, переведя покупку услуг в онлайн.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-points">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-points-hq.png" alt="Личный кабинет Ramayana: баллы, квесты и описание программы" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Контекст</h2>
+            <div>
+              <p>«Водный» контекст: во время отдыха у гостя нет с собой карт и кошелька. Единственный платежный инструмент — RFID-браслет. Личный кабинет выступает цифровым хабом, который агрегирует все действия, привязанные к этому браслету.</p>
+              <p>Технические ограничения баланса: на макетах реализовано разделение на Active Points (доступные для списания сейчас) и Pending Points (бонусы, которые станут активны после 20:00). Это техническое решение защищает систему от фрода и учитывает задержку синхронизации данных с оффлайн-валидаторами парка.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-levels">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-levels-hq.png" alt="Уровни программы лояльности" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Процесс и решения</h2>
+            <ul>
+              <li>Оцифровать офлайн-опыт гостя, связав личный кабинет с RFID-браслетом.</li>
+              <li>Финансовый баланс жестко привязан к реальной валюте (10&nbsp;points = 1&nbsp;THB) для прозрачности расчетов.</li>
+              <li>Система статусов лояльности (Bronze, Silver, Gold, Diamond) для мотивации к новым визитам.</li>
+              <li>Инструмент для кросс-маркетинга с отелями-партнерами Паттайи.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-dashboard">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-dashboard-hq.png" alt="Главный экран личного кабинета Ramayana" />
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-entry loyalty-flow-section" aria-label="Точки входа в программу лояльности">
+          <div class="loyalty-flow-heading" aria-hidden="true">
+            <h2>Точки входа</h2>
+            <img class="loyalty-flow-arrow loyalty-flow-arrow-left" src="assets/loyalty-flow-arrow-right.svg" alt="" />
+            <img class="loyalty-flow-arrow loyalty-flow-arrow-center" src="assets/loyalty-flow-arrow-left.svg" alt="" />
+            <img class="loyalty-flow-arrow loyalty-flow-arrow-right" src="assets/loyalty-flow-arrow-center.svg" alt="" />
+          </div>
+          <div class="loyalty-flow-stage">
+            <article class="loyalty-flow-card loyalty-flow-card-web">
+              <img loading="lazy" decoding="async" src="assets/loyalty-flow-web.png" alt="" />
+              <div>
+                <h2>Веб</h2>
+                <p>Покупка билетов<br />через сайт</p>
+              </div>
+            </article>
+            <article class="loyalty-flow-card loyalty-flow-card-entry">
+              <img loading="lazy" decoding="async" src="assets/loyalty-flow-entry.png" alt="" />
+              <div>
+                <h2>При входе</h2>
+                <p>Сканирование<br />QR на кассах</p>
+              </div>
+            </article>
+            <article class="loyalty-flow-card loyalty-flow-card-inside">
+              <img loading="lazy" decoding="async" src="assets/loyalty-flow-inside.png" alt="" />
+              <div>
+                <h2>Внутри</h2>
+                <p>QR-код<br />на территории парка</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Механика квестов и Геймификация</h2>
+            <p>Задачи разделены по уровням сложности и привязаны к офлайн-контексту («Купи 3&nbsp;порции мороженого», «Прокатись на 3&nbsp;горках»). Каждый блок содержит индикатор прогресса (2/3 done), мотивирующий пользователя завершить действие.</p>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-screen-shot loyalty-shot-quests">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-quests-hq.png" alt="Quests" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Бесплатные фото</h2>
+            <div>
+              <p>Драйвер для регулярной авторизации в личном кабинете. Фотографии с камер на аттракционах автоматически привязываются к RFID-браслету.</p>
+              <p>Установленный лимит хранения файлов (12&nbsp;дней) создаёт триггер FOMO, заставляя гостя зайти в кабинет сразу после визита, скачать контент и увидеть спецпредложения парка и отелей-партнёров.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-screen-shot loyalty-shot-free-photo">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-free-photo-hq.png" alt="Free photos" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>История оплат</h2>
+            <div>
+              <p>В общей ленте транзакций наглядно разделены начисления (+8&nbsp;000) и списания бонусов (-2&nbsp;500).</p>
+              <p>Попап Order Details показывает покупки в подробностях (типы билетов, аренда кабан, локеров, полотенец и трансфер), исключая необходимость обращения гостя на кассу или в саппорт за разъяснениями.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-screen-shot loyalty-shot-payment-history">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-payment-history-hq.png" alt="Payment history" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Семейный аккаунт</h2>
+            <div>
+              <p>Аквапарк — это коллективный отдых, где часто за семью или группу платит один человек. Глава семьи может привязать RFID-браслеты детей или друзей к своему личному кабинету прямо в веб-интерфейсе. Это позволяет пополнять один общий счет вместо администрирования каждого браслета по отдельности.</p>
+              <p>Так же этот функционал снизил нагрузку на оффлайн-точки пополнения внутри парка.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-accompanying">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-family-hq.png" alt="Семейный аккаунт и сопровождающие люди" />
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-groups">
+          <img loading="lazy" decoding="async" class="loyalty-case-composite" src="assets/loyalty-case-groups-hq.png" alt="Семейный аккаунт и сопровождающие люди" />
+        </section>
+
+        <section class="loyalty-text-section">
+          <div class="loyalty-copy-row">
+            <h2>Адаптив</h2>
+            <p>Для всех макетов был сделан адаптив.</p>
+          </div>
+        </section>
+
+        <section class="loyalty-shot loyalty-shot-final loyalty-final-flow" aria-label="Адаптивные экраны личного кабинета Ramayana">
+          <div class="loyalty-final-grid">
+            <div class="loyalty-final-screen loyalty-final-screen-account">
+              <img loading="lazy" decoding="async" src="assets/loyalty-final-account.png" alt="Мобильный экран личного кабинета" />
+            </div>
+            <div class="loyalty-final-screen loyalty-final-screen-referral">
+              <img loading="lazy" decoding="async" src="assets/loyalty-final-referral.png" alt="Мобильный экран реферальной программы" />
+            </div>
+            <div class="loyalty-final-screen loyalty-final-screen-quests">
+              <img loading="lazy" decoding="async" src="assets/loyalty-final-quests.png" alt="Мобильный экран заданий" />
+            </div>
+            <div class="loyalty-final-screen loyalty-final-screen-partners">
+              <img loading="lazy" decoding="async" src="assets/loyalty-final-partners.png" alt="Мобильный экран партнеров" />
+            </div>
+          </div>
+        </section>
+
+        <a class="project-back" href="#portfolio" aria-label="Вернуться к проектам">
+          <span class="project-back-icon" aria-hidden="true">
+            <span class="project-back-icon-face project-back-icon-front">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+            <span class="project-back-icon-face project-back-icon-back">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+          </span>
+          <span class="project-back-label">к проектам</span>
+        </a>
+      </section>
+
+      <section class="page page-project page-mark-formelle" data-page-panel="mark-formelle" aria-label="Проект Mark formelle">
+        <section class="mf-section mf-hero">
+          <div class="mf-description">
+            <div class="project-hero-meta">
+              <div class="show-tags">
+                <span class="pill">2024–2026</span>
+              </div>
+            </div>
+            <h1>Mark Formelle. Сайт &amp; бронирование</h1>
+            <p class="mf-summary">
+              <span class="mf-summary-label" aria-hidden="true">→</span>
+              <span>+18% в оплату</span> снижение процента брошенных корзин, рост конверсии этапа оформления заказа,
+              <span>-45 секунд</span> ускорение оформления заказа, рост бронирований через сайт.
+            </p>
+          </div>
+          <div class="mf-flow mf-cover-flow">
+            <div class="mf-cover-video-frame" aria-label="Флоу бронирования Mark Formelle">
+              <video data-src="assets/mark-formelle-cover-video.mp4" muted loop playsinline preload="none"></video>
+            </div>
+          </div>
+        </section>
+
+        <section class="mf-section">
+          <div class="mf-textrow mf-textrow-wide">
+            <h2>О компании и моей роли</h2>
+            <p>
+              Mark Formelle — крупный международный fashion-ритейлер и производитель базовой одежды с собственной розничной сетью из более чем 300 магазинов.
+              <br /><br />
+              Я была единственным продуктовым дизайнером на e-commerce направлении и вела задачи автономно: от проектирования чекаута и флоу бронирования до контроля разработки. На старте единых гайдлайнов не было, поэтому я оперативно собрала с нуля рабочий UI-kit, что позволило навести порядок в хаосе и в разы ускорить сборку мобильных и десктопных экранов.
+            </p>
+          </div>
+        </section>
+
+        <section class="mf-section">
+          <div class="mf-textrow mf-textrow-wide">
+            <h2>Проблемы</h2>
+            <div>
+              <p>
+                Перед e-commerce платформой стояли две ключевые проблемы, которые прямо влияли на доход компании:
+              </p>
+              <ul>
+                <li>Дроп-офф в чекауте: старая форма оформления заказа путала пользователей кашей из способов доставки, из-за чего они бросали корзину перед оплатой.</li>
+                <li>Изоляция оффлайна: если нужного размера не оказывалось в интернет-магазине, пользователь просто уходил с сайта. При этом вещь могла быть в наличии в физическом магазине рядом с ним.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="mf-section">
+          <div class="mf-textrow mf-textrow-wide">
+            <h2>Бронь из карточки товара</h2>
+            <div>
+              <p>Была продумана интерактивная проверка остатков: пользователь открывает карту и видит, в каких именно магазинах города выбранная вещь есть в наличии прямо сейчас.</p>
+              <p>Быстрый резерв: оформление брони сокращено до ввода номера телефона. Не нужно заполнять длинный адрес доставки — вещь резервируется в оффлайне за секунды.</p>
+            </div>
+          </div>
+          <div class="mf-flow mf-product-flow">
+            <img loading="lazy" decoding="async" class="mf-card-desktop" src="assets/mf-exact-product-card.png" alt="" />
+            <img loading="lazy" decoding="async" class="mf-flow-wide flow-booking" src="assets/mf-exact-booking.png" alt="" />
+            <img loading="lazy" decoding="async" class="mf-flow-wide flow-booking-city" src="assets/mf-exact-city.png" alt="" />
+            <img loading="lazy" decoding="async" class="mf-flow-wide flow-booking-form" src="assets/mf-exact-booking-form.png" alt="" />
+            <img loading="lazy" decoding="async" class="mf-flow-wide flow-booking-ready" src="assets/mf-exact-booking-ready.png" alt="" />
+            <img loading="lazy" decoding="async" class="mf-flow-wide flow-express" src="assets/mf-exact-express.png" alt="" />
+          </div>
+        </section>
+
+        <section class="mf-section">
+          <div class="mf-textrow mf-textrow-checkout">
+            <h2>Корзина</h2>
+            <div>
+              <p>
+                Предыдущий вариант корзины совмещал в себе одновременно саму корзину и оформление заказа на одной странице. Это путало пользователей и делало сценарий чекаута перегруженным и неудобным.
+                <br /><br />
+                Разделили корзину и чек-аут, обновили дизайн интерфейса, унифицировали многие элементы для UI-kit. В итоге корзина стала проще в восприятии и удобнее в использовании.
+              </p>
+              <p class="mf-result">✦ В результате конверсия оформленных заказов увеличилась на 7%.</p>
+            </div>
+          </div>
+          <div class="mf-flow mf-checkout-flow">
+            <div class="mf-checkout-pics">
+              <img loading="lazy" decoding="async" class="checkout-cart" src="assets/mf-exact-cart.png" alt="" />
+              <img loading="lazy" decoding="async" class="checkout-form" src="assets/mf-exact-checkout.png" alt="" />
+              <img loading="lazy" decoding="async" class="checkout-final" src="assets/mf-exact-courier.png" alt="" />
+              <img loading="lazy" decoding="async" class="checkout-city" src="assets/mf-exact-mobile-city.png" alt="" />
+              <img loading="lazy" decoding="async" class="checkout-courier" src="assets/mf-exact-mobile-courier.png" alt="" />
+              <img loading="lazy" decoding="async" class="checkout-shop" src="assets/mf-exact-mobile-shop.png" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <section class="mf-section">
+          <div class="mf-textrow mf-textrow-wide mf-textrow-search">
+            <h2>Хидер, поиск</h2>
+            <p>
+              Инициировала обновление поиска и хидера, так как текущий вариант был сделан верстальщиком без макетов, не учитывал рекомендации и популярные запросы, не вписывался в стилистику сайта.
+              <br />
+              Хидер занимал по высоте немаленькую часть сайта, что скорее раздражало пользователей.
+              <br /><br />
+              После обсуждения с командой маркетинга и аналитиком добавили возможность поиска по названию, цвету и артикулу, также добавили вывод рекомендаций на основе просмотренных товаров и вывели популярные категории запросов.
+              <br /><br />
+              Хидер значительно уменьшили, обновили дизайн и иконки.
+              <br />
+              Страница стала восприниматься гораздо проще.
+            </p>
+          </div>
+          <div class="mf-flow mf-search-flow">
+            <img loading="lazy" decoding="async" src="assets/mf-exact-search.png" alt="" />
+          </div>
+          <div class="mf-photo-strip mf-photo-strip-header">
+            <img loading="lazy" decoding="async" src="assets/mf-exact-photo.jpg" alt="" />
+          </div>
+        </section>
+
+        <section class="mf-section mf-ui-kit">
+          <div class="mf-textrow mf-textrow-uikit">
+            <h2>UI kit</h2>
+            <p>
+              Помимо работы над сайтом и SaaS-приложением, я инициировала создание и внедрение полноценного UI kit: сайт почти не использовал атомы и более крупные компоненты.
+              <br />
+              По мере развития UI kit дизайн и разработка стали быстрее и удобнее, а изменения — проще во внедрении.
+            </p>
+          </div>
+          <div class="mf-flow mf-uikit-flow">
+            <div class="mf-uikit-row">
+              <div class="mf-uikit-desktop-stack">
+                <img loading="lazy" decoding="async" class="mf-uikit-desktop-one" src="assets/mf-exact-ui-main.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="mf-uikit-desktop-two" src="assets/mf-exact-ui-desktop.png" alt="" />
+              </div>
+              <div class="mf-uikit-mobile-stack">
+                <img loading="lazy" decoding="async" class="mf-uikit-mobile-one" src="assets/mf-exact-ui-mobile-main.png" alt="" />
+                <img loading="lazy" decoding="async" class="mf-uikit-mobile-two" src="assets/mf-exact-ui-mobile-second.png" alt="" />
+                <img loading="lazy" decoding="async" class="mf-uikit-mobile-three" src="assets/mf-exact-ui-mobile-third.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <a class="project-back" href="#portfolio" aria-label="Вернуться к проектам">
+          <span class="project-back-icon" aria-hidden="true">
+            <span class="project-back-icon-face project-back-icon-front">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+            <span class="project-back-icon-face project-back-icon-back">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+          </span>
+          <span class="project-back-label">к проектам</span>
+        </a>
+      </section>
+
+      <section class="page page-project page-design-system" data-page-panel="design-system" aria-label="Проект Дизайн-система Ramayana">
+        <section class="mf-section mf-hero design-system-hero">
+          <div class="mf-description design-system-description">
+            <div class="project-hero-meta">
+              <div class="show-tags">
+                <span class="pill">2024–2026</span>
+              </div>
+            </div>
+            <h1>Дизайн-система Ramayana</h1>
+            <p class="mf-summary design-system-summary">
+              <span class="mf-summary-label" aria-hidden="true">→</span> <strong>в 2 раза</strong> быстрее передача экранов в разработку,<br />разработчики начали внедрять компоненты
+            </p>
+          </div>
+        </section>
+
+        <section class="design-system-media design-system-media-cover" aria-label="Обложка дизайн-системы Ramayana">
+          <img loading="lazy" decoding="async" src="assets/design-system-cover.png" alt="Обложка дизайн-системы Ramayana" />
+        </section>
+
+        <section class="mf-section mf-textrow design-system-textrow design-system-problems">
+          <h2>Проблемы</h2>
+          <ul>
+            <li><strong>Нет консистентности</strong><br />Везде разные расстояния, цвета, скругления, сборка через группы и отсутствие лейаутов</li>
+            <li><strong>Проблемы в организации компонентов</strong><br />Компоненты создавались свои для каждого файла в Figma</li>
+            <li><strong>Нет переиспользования</strong><br />Многие блоки, размеры шрифтов и прочие части макета каждый раз создавались с нуля</li>
+            <li><strong>Долгая разработка дизайн-решений</strong><br />Тратится время на согласование UI по каждому дизайн-решению.</li>
+            <li><strong>Не используется потенциал</strong><br />Учитывая популярность и размеры сайта, отсутствие переменных и компонентного подхода заранее затрудняет развитие и рост продукта (требуется программа лояльности, b2b-платформа, POS, касса самообслуживания и др.)</li>
+          </ul>
+        </section>
+
+        <section class="design-system-media design-system-panel" aria-label="Процесс создания дизайн-системы">
+          <img loading="lazy" decoding="async" src="assets/design-system-flow.png" alt="Процесс создания дизайн-системы" />
+        </section>
+
+        <section class="mf-section mf-textrow design-system-textrow">
+          <h2>Foundations</h2>
+          <p>Изучив все компоненты, отступы, цвета и формы, выделила и оставила наиболее повторяющиеся.<br /><br />Первый шаг — создание переменных примитивов: цветовой палитры на основе уже имеющихся цветов, числовых значений для паддингов, гепов, скруглений, прозрачности, теней, шрифтовых размеров и пр.<br /><br />Второй шаг — нанизывание семантики на текущие примитивы. Важно отметить, что поскольку сайт из-за своей азиатской специфики имел большое количество цветов + даже в помещениях было много солнечного света = особенно важно было учесть контентную контрастность на каждом цвете. Каждый цвет был прочекан через Colour contrast checker</p>
+        </section>
+
+        <div class="design-system-stages" aria-label="Этапы дизайн-системы">
+          <span>Foundations/Tokens</span><span>Components</span><span>Templates</span>
+        </div>
+
+        <section class="design-system-media design-system-panel" aria-label="Токены дизайн-системы">
+          <img loading="lazy" decoding="async" src="assets/design-system-foundations.png" alt="Токены дизайн-системы Ramayana" />
+        </section>
+
+        <section class="mf-section mf-textrow design-system-textrow">
+          <h2>Components</h2>
+          <p>Постепенно сокращали повторяющиеся не единообразные элементы и контролы, внедряя компоненты, использующие семантические токены. Такой подход гарантировал, что система останется масштабируемой, интерфейс будет консистентным, а код — чистым.</p>
+        </section>
+
+        <section class="design-system-media design-system-components" aria-label="Компоненты дизайн-системы">
+          <img loading="lazy" decoding="async" class="design-system-buttons" src="assets/design-system-buttons.png" alt="Кнопки дизайн-системы" />
+          <div class="design-system-components-column">
+            <img loading="lazy" decoding="async" src="assets/design-system-inputs.png" alt="Поля ввода дизайн-системы" />
+            <img loading="lazy" decoding="async" src="assets/design-system-icons.png" alt="Иконки дизайн-системы" />
+          </div>
+        </section>
+
+        <section class="mf-section mf-textrow design-system-textrow">
+          <h2>Templates</h2>
+          <p>Шаблоны и «организмы»: страницы, таблицы и крупные модули сайта, хедеры и футеры для различных флоу, функциональные баннеры и т. д.<br /><br />Темплейты пополнялись также вместе с развитием продукта, с появлением B2B-платформы и программы лояльности — сайдбары, графики, интерактивные таблицы и остальные.</p>
+        </section>
+
+        <section class="design-system-media design-system-templates" aria-label="Шаблоны дизайн-системы">
+          <div class="design-system-template-crop design-system-template-header"><img loading="lazy" decoding="async" src="assets/design-system-header.png" alt="Хедер сайта Ramayana" /></div>
+          <div class="design-system-template-crop design-system-template-statistics"><img loading="lazy" decoding="async" src="assets/design-system-statistics.png" alt="Статистика Ramayana" /></div>
+        </section>
+
+        <section class="mf-section mf-textrow design-system-textrow design-system-done">
+          <h2>Что было сделано</h2>
+          <ul>
+            <li>Собрана информация и анализ ситуации в отделе дизайна</li>
+            <li>Разработаны примитивные и семантические токены</li>
+            <li>Разработаны дизайн-компоненты</li>
+            <li>Подготовлен гайд по использованию компонентов</li>
+            <li>Регулярные встречи по дизайн-системе</li>
+          </ul>
+        </section>
+
+        <a class="project-back" href="#portfolio" aria-label="Вернуться к проектам">
+          <span class="project-back-icon" aria-hidden="true">
+            <span class="project-back-icon-face project-back-icon-front">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+            <span class="project-back-icon-face project-back-icon-back">
+              <svg viewBox="0 0 14 14" focusable="false">
+                <path d="M11.3725 2.62325L3.37012 10.6256" />
+                <path d="M3.01352 2.99271V10.9885H11.0093" />
+              </svg>
+            </span>
+          </span>
+          <span class="project-back-label">к проектам</span>
+        </a>
+      </section>
+    </main>
+
+    <script src="script.js?v=20261029-coming-soon"></script>
+  </body>
+</html>

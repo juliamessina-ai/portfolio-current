@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time Concept</title>
+<link rel="stylesheet" href="../radio/styles.css">
+<style>
+  html, body, .presentation { background: transparent; overflow: hidden; }
+  body:not(.screen-only) .presentation { padding: 0; height: 100svh; min-height: 0; }
+  body:not(.screen-only) .device-wrap { width: 411px; flex-shrink: 0; }
+  .device-wrap .phone {
+    padding: 12px;
+    border-radius: 65px;
+    box-shadow: 0 0 0 1px #5c5d57, 0 0 0 3px #b5b5ad, 1px 2px 0 4px #64665f;
+  }
+  iframe { display: block; border: 0; width: 385px; height: 819px; }
+</style>
+<main class="presentation">
+  <div class="device-wrap"><div class="phone">
+    <i class="side silent"></i><i class="side volume-up"></i><i class="side volume-down"></i><i class="side power"></i>
+    <div class="screen"><iframe src="index.html" title="Time" tabindex="-1"></iframe></div>
+  </div></div>
+</main>
+<script>
+  const device = document.querySelector('.device-wrap');
+  if (new URLSearchParams(location.search).has('display')) {
+    const sheet = document.createElement('link');
+    sheet.rel = 'stylesheet';
+    sheet.href = '../display.css';
+    document.head.append(sheet);
+    const preview = device.querySelector('iframe');
+    preview.addEventListener('load', () => {
+      preview.contentDocument?.querySelector('.island')?.style.setProperty('display', 'none');
+    });
+  }
+  function fit() {
+    const scale = Math.min((innerWidth - 32) / 411, (innerHeight - 32) / device.offsetHeight);
+    device.style.transform = 'scale(' + Math.max(.1, scale) + ')';
+  }
+  new ResizeObserver(fit).observe(document.querySelector('.presentation'));
+  fit();
+</script>
+</html>
